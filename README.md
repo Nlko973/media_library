@@ -1,36 +1,40 @@
-# Медиатека
+# Media Library
 
-Локальный менеджер фото и видео на Electron. Приложение хранит файлы рядом с проектом и помогает раскладывать их по категориям, тегам и избранному.
+A local photo and video manager built with Electron. The application stores files alongside the project and helps organize them using categories, tags, and favorites.
 
-## Быстрый запуск на Windows
+> **Language notice:** The application interface is in Russian.
 
-Дважды нажмите `Start.bat` в корне проекта. Скрипт сам проверит зависимости и запустит приложение.
+## Quick Start on Windows
 
-Если удобнее PowerShell:
+Double-click `Start.bat` in the project root. The script checks dependencies and launches the application automatically.
+
+Alternatively, use PowerShell:
 
 ```powershell
 .\run.ps1
 ```
 
-## Ручной запуск
+## Manual Setup
 
 ```powershell
 npm.cmd install
 npm.cmd run start
 ```
 
-## Где хранятся данные
+## Data Storage
 
-- Медиафайлы: `programm/data/photos` и `programm/data/videos`
-- Метаданные: `programm/metadata.json`
-- Миниатюры: подпапки `thumbnails` внутри хранилища фото и видео
+- Media files: `programm/data/photos` and `programm/data/videos`
+- Metadata: `programm/metadata.json`
+- Thumbnails: `thumbnails` subdirectories within the photo and video storage directories
 
-## Возможности
+## Features
 
-- Импорт отдельных файлов или целой папки
-- Категории для фото и видео
-- Теги, поиск и исключение выбранных тегов
-- Избранное, редактирование описания и удаление файлов
-- Миниатюры для изображений и видео
+- Import individual files or an entire folder
+- Organize photos and videos into categories
+- Tag-based search and exclusion of selected tags
+- Favorites, description editing, and file deletion
+- Image and video thumbnails
 
-Для сборки в отдельный `.exe` можно добавить конфигурацию `electron-builder`.
+## Packaging
+
+To build a standalone `.exe`, an `electron-builder` configuration can be added.
