@@ -1,5 +1,7 @@
 # Media Library
 
+[Русский README](README.ru.md)
+
 A local photo and video manager built with Electron. The application stores files alongside the project and helps organize them using categories, tags, and favorites.
 
 > **Language notice:** The application interface is in Russian.
